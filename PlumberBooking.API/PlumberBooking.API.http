@@ -1,0 +1,6 @@
+@PlumberBooking.API_HostAddress = http://localhost:5063
+
+GET {{PlumberBooking.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

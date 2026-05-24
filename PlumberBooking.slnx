@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PlumberBooking.API/PlumberBooking.API.csproj" />
+  <Project Path="PlumberBooking.Tests/PlumberBooking.Tests.csproj" />
+</Solution>
